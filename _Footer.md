@@ -1,9 +1,14 @@
 ## Team Members
 - Colm Agnew Gallagher
-- Fiona Eguare
+- Manasvi Prakash
+- Eugene Gan
 - Manab Kumar Biswas
 - Yatharth Jain
 - Parth Asthana
-- Nishpreet
-- Shaardul
-- Eugene
+- Nishpreet Kaur Sethi
+- Shaardul Singh
+- Ishan Goyal
+- Jason Boutlas
+- Komal Chaudhary
+- Anushka Goyal
+- Siddharth Lala
